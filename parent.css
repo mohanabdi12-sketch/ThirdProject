@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.sideNav{
+    position: fixed;
+    width: 20%;
+    height: 100vh;
+    background-color: green;
+}
+
+
+.title{
+    display: flex;
+    color: white;
+    font-size: 1.3em;
+    margin-top: 55%;
+    gap: 8px;
+    margin-left: 30px;
+}
+.title i{
+    font-size: 1.8em;
+    padding-top: 5px;
+}
+.title2{
+    display: flex;
+    color: white;
+    font-size: 1.3em;
+    margin-top: 60px;
+    gap: 8px;
+    margin-left: 30px;
+}
+.title2 i{
+    font-size: 1.8em;
+    padding-top: 5px;
+}
